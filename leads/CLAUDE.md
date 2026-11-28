@@ -17,9 +17,9 @@ The leads.csv file uses these required columns:
 - `first_name` - Contact's first name
 - `last_name` - Contact's last name
 - `email` - Must end in @example.com
-- `group` - Customer segment (e.g., tea-curious, gift-buyers, daily-drinkers)
-- `joined_on` - Date they joined the waitlist (YYYY-MM-DD format)
-- `consent` - How consent was obtained (e.g., "waitlist form")
+- `group` - Customer segment (e.g., umrah-travelers, business-travelers, vacation-seekers, budget-explorers)
+- `joined_on` - Date they subscribed (YYYY-MM-DD format)
+- `consent` - How consent was obtained (e.g., "website signup")
 
 ### Safety
 
