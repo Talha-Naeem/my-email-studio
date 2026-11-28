@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Purpose
 
-This is an email marketing studio for planning and writing email campaigns for small businesses. The studio follows a structured workflow from campaign planning through to safe email delivery using practice servers.
+This is an email marketing studio for an Airlines Travel Agency. The studio is used for planning and writing email campaigns to promote flights, vacation packages, travel deals, and loyalty programs. The studio follows a structured workflow from campaign planning through to safe email delivery using practice servers.
 
 ## Folder Structure
 
@@ -38,7 +38,7 @@ Email files follow a strict format defined in `.claude/rules/emails.md`:
 Required columns: first_name, last_name, email, group, joined_on, consent
 - All emails must be @example.com
 - Every row needs consent value
-- Organized by customer groups (e.g., tea-curious, gift-buyers, daily-drinkers)
+- Organized by traveler segments (e.g., business-travelers, vacation-seekers, budget-explorers, luxury-travelers)
 
 ## Key Integrations
 
@@ -104,5 +104,17 @@ Set environment variables before running claude:
 - `SENDER_EMAIL_ADDRESS=<verified-sender>`
 
 The safety guard still enforces test-address-only sending.
+
+## Brand Context
+
+This studio is configured for an Airlines Travel Agency brand. Email campaigns will focus on:
+- Flight promotions and special fares
+- Vacation package deals
+- Destination highlights
+- Loyalty program benefits
+- Seasonal travel opportunities
+- Last-minute deals
+
+Traveler segments may include business travelers, vacation seekers, budget explorers, luxury travelers, and frequent flyers.
 
 @brand/voice.md
