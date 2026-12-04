@@ -1,0 +1,10 @@
+{
+  "hooks": [
+    {
+      "id": "send-guard",
+      "type": "PreToolUse",
+      "matcher": "mcp__resend__.*",
+      "command": "node \"$CLAUDE_PROJECT_DIR/.claude/hooks/send-guard.mjs\""
+    }
+  ]
+}
