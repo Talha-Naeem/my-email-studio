@@ -3,9 +3,9 @@ Preview: We handle the paperwork while you prepare for your trip. Step by step g
 
 Hi {{first_name}},
 
-Here's exactly what happens when you use our umrah visa service:
+No surprise fees and no guesswork. Here's exactly what happens when you use our umrah visa service:
 
-You send us your documents and we review them within 24 hours. If anything is missing or needs correction, we tell you right away.
+You send us your documents and we review them within 24 hours. If anything is missing or needs correction, we tell you right away, which helps you avoid paying for a resubmission.
 
 We submit your application to the proper channels and track its progress. You get updates at each stage so you know where things stand.
 

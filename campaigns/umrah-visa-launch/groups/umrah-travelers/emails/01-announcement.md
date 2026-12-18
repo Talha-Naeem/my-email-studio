@@ -3,9 +3,9 @@ Preview: Book your flights and visa processing in one place. Here's how it works
 
 Hi {{first_name}},
 
-We're adding umrah visa processing to our services. Now you can book your flights and handle your visa paperwork through one agency.
+If you're planning umrah, we can now take care of your visa as well as your flights. Both are handled through one agency, so you have fewer details to manage.
 
-We'll guide you through the requirements, check your documents, and submit your application. You'll know exactly what's needed and how long it takes.
+We'll guide you through the requirements, check your passport and photos against the umrah requirements, and submit your application. You'll know exactly what's needed and how long it takes.
 
 See what's included and get pricing details.
 

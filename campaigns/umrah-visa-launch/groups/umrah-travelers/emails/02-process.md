@@ -3,13 +3,13 @@ Preview: We handle the paperwork while you prepare for your trip. Step by step g
 
 Hi {{first_name}},
 
-Here's exactly what happens when you use our umrah visa service:
+If you're preparing for umrah, here's exactly what happens when you use our visa service:
 
 You send us your documents and we review them within 24 hours. If anything is missing or needs correction, we tell you right away.
 
 We submit your application to the proper channels and track its progress. You get updates at each stage so you know where things stand.
 
-Once approved, we send you your visa documents with clear instructions for your arrival in Saudi Arabia.
+Once approved, we send you your visa documents with clear instructions for your arrival in Jeddah or Madinah.
 
 [Start your visa application](https://travel.example/umrah-visas)
 
